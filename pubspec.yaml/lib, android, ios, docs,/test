@@ -1,0 +1,31 @@
+salehuddin_creator/
+│
+├── lib/
+│   ├── main.dart
+│   ├── app.dart
+│   │
+│   ├── models/
+│   │   └── project.dart
+│   │
+│   ├── screens/
+│   │   └── studio_screen.dart
+│   │
+│   └── services/
+│       ├── ai_links.dart
+│       ├── project_store.dart
+│       ├── media_service.dart
+│       ├── ffmpeg_service.dart
+│       └── cloud_render.dart
+│
+├── docs/
+│   ├── FFMPEG_NATIVE_SETUP.md
+│   ├── AI_PROVIDER_WORKFLOW.md
+│   ├── CLOUD_RENDER_API.md
+│   └── GITHUB_STEPS.md
+│
+├── android/
+├── ios/
+├── test/
+├── .github/
+├── pubspec.yaml
+└── README.md
